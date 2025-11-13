@@ -369,33 +369,43 @@
                         <h2 class="text-[40px] md:text-[35px] sm:text-[30px] xxs:text-[28px] font-semibold text-edblue mb-[7px]">¿Listo para sumarte al foro más relevante del sector inmobiliario en la Bahía?</h2>
                         <p class="text-edgray font-normal text-[16px] mb-[38px]">Déjanos tus datos y separa tu lugar hoy mismo. ¡Nos vemos en Puerto Vallarta!                        </p>
 
-                        <form id="FormCurso" action="#" class="grid grid-cols-2 xxs:grid-cols-1 gap-[30px] xs:gap-[20px] text-[16px]">
+                        <form id="form-foro-inm2025" class="grid grid-cols-2 xxs:grid-cols-1 gap-[30px] xs:gap-[20px] text-[16px]">
                             <div>
-                                <label for="ed-contact-name" class="font-lato font-semibold text-edblue block mb-[12px]">Nombre Completo <span class="text-red-500">*</span></label>
-                                <input type="text" name="name" id="ed-contact-name" placeholder="Tu nombre" class="border border-[#ECECEC] h-[55px] px-[20px] xs:px-[15px] rounded-[4px] w-full focus:outline-none" required>
-                            </div>
-                            <div>
-                                <label for="ed-contact-agency" class="font-lato font-semibold text-edblue block mb-[12px]">Agencia o empresa <span class="text-red-500">*</span></label>
-                                <input type="text" name="agency" id="ed-contact-agency" placeholder="Tu agencia o empresa" class="border border-[#ECECEC] h-[55px] px-[20px] xs:px-[15px] rounded-[4px] w-full focus:outline-none" required>
-                            </div>
-                            <div>
-                                <label for="ed-contact-email" class="font-lato font-semibold text-edblue block mb-[12px]">Correo Electrónico <span class="text-red-500">*</span></label>
-                                <input type="email" name="email" id="ed-contact-email" placeholder="Tu correo Electrónico" class="border border-[#ECECEC] h-[55px] px-[20px] xs:px-[15px] rounded-[4px] w-full focus:outline-none" required>
-                            </div>
-                            <div>
-                                <label for="ed-contact-phone" class="font-lato font-semibold text-edblue block mb-[12px]">Teléfono <span class="text-red-500">*</span></label>
-                                <input type="tel" name="phone" id="ed-contact-phone" placeholder="Tu teléfono" class="border border-[#ECECEC] h-[55px] px-[20px] xs:px-[15px] rounded-[4px] w-full focus:outline-none" required>
-                            </div>
-                            <div class="mt-4">
-                                <div class="flex items-center">
-                                    <input type="checkbox" id="privacy-policy" name="privacy-policy" required>
-                                    <label for="privacy-policy" class="ml-2">He leido y acepto las <br> <a href="https://ampirivieranayarit.com/copyright-policy/" class="text-edblue underline">Políticas de Privacidad</a></label>
+                                <label for="name" class="font-lato font-semibold text-edblue block mb-[12px]">Nombre Completo <span class="text-red-500">*</span></label>
+                                <input type="text" name="name" id="name" placeholder="Tu nombre" required
+                                       class="border border-[#ECECEC] h-[55px] px-[20px] rounded-[4px] w-full focus:outline-none">
+                              </div>
+                              <div>
+                                <label for="agency" class="font-lato font-semibold text-edblue block mb-[12px]">Agencia o empresa <span class="text-red-500">*</span></label>
+                                <input type="text" name="agency" id="agency" placeholder="Tu agencia o empresa" required
+                                       class="border border-[#ECECEC] h-[55px] px-[20px] rounded-[4px] w-full focus:outline-none">
+                              </div>
+                              <div>
+                                <label for="email" class="font-lato font-semibold text-edblue block mb-[12px]">Correo Electrónico <span class="text-red-500">*</span></label>
+                                <input type="email" name="email" id="email" placeholder="Tu correo electrónico" required
+                                       class="border border-[#ECECEC] h-[55px] px-[20px] rounded-[4px] w-full focus:outline-none">
+                              </div>
+                              <div>
+                                <label for="phone" class="font-lato font-semibold text-edblue block mb-[12px]">Teléfono <span class="text-red-500">*</span></label>
+                                <input type="tel" name="phone" id="phone" placeholder="Tu teléfono" required
+                                       class="border border-[#ECECEC] h-[55px] px-[20px] rounded-[4px] w-full focus:outline-none">
+                              </div>
+                              <div class="mt-4 col-span-2">
+                                <div class="flex items-start">
+                                  <input type="checkbox" id="privacy-policy" name="privacy-policy" required>
+                                  <label for="privacy-policy" class="ml-2 text-sm">
+                                    He leído y acepto las <a href="https://ampirivieranayarit.com/copyright-policy/" class="text-edblue underline">Políticas de Privacidad</a>
+                                  </label>
                                 </div>
-                            </div>
-                            <div class="mt-4">
-                                <input type="hidden" name="form_id" value="curso" />
-                                <button type="submit" class="bg-edpurple h-[55px] px-[24px] rounded-[10px] text-[16px] font-medium text-white hover:bg-edblue">Confirmar asistencia<span class="icon pl-[10px]"><i class="fa-solid fa-arrow-right-long"></i></span></button>
-                            </div>
+                              </div>
+                            
+                              <div class="mt-4 col-span-2">
+                                <input type="hidden" name="form_id" value="foro_inm2025">
+                                <button type="submit" class="bg-edpurple h-[55px] px-[24px] rounded-[10px] text-[16px] font-medium text-white hover:bg-edblue">
+                                  Confirmar asistencia
+                                  <span class="icon pl-[10px]"><i class="fa-solid fa-arrow-right-long"></i></span>
+                                </button>
+                              </div>
                         </form>
                     </div>
                 </div>
@@ -601,51 +611,80 @@
     <script src="assets/js/accordion.js"></script>
 
     <script>
-        document.getElementById("FormCurso").addEventListener("submit", function (event) {
-            event.preventDefault();
+        document.getElementById('form-foro-inm2025').addEventListener('submit', async function (e) {
+          e.preventDefault();
         
-            const form = event.target;
-            const formData = new FormData(form);
+          const form = e.target;
+          const formData = new FormData(form);
+          const submitBtn = form.querySelector('button[type="submit"]');
         
-            console.log("Datos del Formulario:");
-            for (let [key, value] of formData.entries()) {
-                console.log(`${key}: ${value}`);
+          const datos = {
+            name: formData.get('name'),
+            agency: formData.get('agency'),
+            email: formData.get('email'),
+            phone: formData.get('phone'),
+            form_id: formData.get('form_id'),
+          };
+        
+          // Mostrar loading
+          Swal.fire({
+            title: 'Enviando...',
+            text: 'Por favor espera mientras registramos tus datos.',
+            allowOutsideClick: false,
+            didOpen: () => {
+              Swal.showLoading();
             }
+          });
         
-            fetch(form.action, {
-                method: "POST",
-                body: formData
-            })
-            .then((response) => response.text())
-            .then((text) => {
-    Swal.fire({
-        title: "¡Gracias por participar en el sondeo!",
-        text: "Tu respuesta ha sido enviada correctamente.",
-        icon: "success",
-        showCancelButton: false,
-        confirmButtonText: "Ver más info",
-        confirmButtonColor: "#5B21B6", // morado personalizado
-        allowOutsideClick: false
-    }).then((result) => {
-        if (result.isConfirmed) {
-            window.location.href = "https://www.nar.realtor/education/designations-and-certifications/cips-designation";
-        }
-    });
-
-    // Limpia el formulario
-    form.reset();
-})
-
-            .catch((error) => {
-                Swal.fire({
-                    title: "Error",
-                    text: "Ocurrió un problema. Intenta nuevamente.",
-                    icon: "error",
-                    confirmButtonText: "Aceptar",
-                });
-                console.error("Error al enviar el formulario:", error);
+          try {
+            const response = await fetch('https://script.google.com/macros/s/AKfycbwH6gKxocWqOiGN8HjVIGfbiDy8vH0N266flxIo6DPg1gqhpNoT1DR6eCcLaqi6IbUn/exec', { // 🔁 REEMPLAZA con tu URL
+              method: 'POST',
+              mode: 'no-cors',
+              body: new URLSearchParams(datos)
             });
+        
+            // Mostrar confirmación
+            Swal.fire({
+              icon: 'success',
+              title: '¡Registro exitoso!',
+              html: `
+                <p>Gracias, <strong>${datos.name}</strong>.</p>
+                <p>Tu registro ha sido recibido correctamente.</p>
+                <br>
+                <button class="swal2-confirm swal2-styled" onclick="verRegistro(${JSON.stringify(datos).replace(/"/g, '&quot;')})">
+                  Ver registro
+                </button>
+              `,
+              showConfirmButton: false
+            });
+        
+            form.reset();
+        
+          } catch (error) {
+            console.error(error);
+            Swal.fire({
+              icon: 'error',
+              title: 'Error',
+              text: 'Hubo un problema al enviar tu registro. Intenta nuevamente más tarde.'
+            });
+          }
         });
+        
+        function verRegistro(datos) {
+          Swal.fire({
+            icon: 'info',
+            title: 'Tu Registro',
+            html: `
+              <ul style="text-align: left;">
+                <li><strong>Nombre:</strong> ${datos.name}</li>
+                <li><strong>Agencia:</strong> ${datos.agency}</li>
+                <li><strong>Email:</strong> ${datos.email}</li>
+                <li><strong>Teléfono:</strong> ${datos.phone}</li>
+              </ul>
+            `,
+            confirmButtonText: 'Cerrar'
+          });
+        }
     </script>
         
 </body>
